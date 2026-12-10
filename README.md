@@ -5,13 +5,15 @@
 
 <p align="center">
   <a href="https://github.com/Alessandro-BS">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E8590C&center=true&vCenter=true&width=760&lines=LMS+multi-instituto+en+producci%C3%B3n+(PHP+8.3+%C2%B7+3.000%2B+tests);App+m%C3%B3vil+full+stack+v2.0.0%3A+Expo+%2B+Express+%2B+PostgreSQL;IA+aplicada+del+lado+del+servidor%3A+OpenAI+y+Gemini;Clean+Architecture%2C+TDD%2C+Git+Flow+y+PRs+revisados" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E8590C&center=true&vCenter=true&width=760&lines=LMS+multi-instituto+en+producci%C3%B3n+(PHP+8.3+%C2%B7+3.000%2B+tests);Yarby%3A+validaci%C3%B3n+autom%C3%A1tica+de+pagos+Yape+y+Plin;App+m%C3%B3vil+full+stack+v2.0.0%3A+Expo+%2B+Express+%2B+PostgreSQL;Visi%C3%B3n+por+computadora%3A+autocobro+y+Guardian;Del+dato+crudo+al+tablero%3A+Databricks+%2B+Power+BI" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="#-proyectos-destacados"><img src="https://img.shields.io/badge/Proyectos-1f2a44?style=for-the-badge&logo=rocket&logoColor=white" alt="Proyectos"/></a>
-  <a href="#-cómo-trabajo"><img src="https://img.shields.io/badge/C%C3%B3mo_trabajo-e8590c?style=for-the-badge&logo=githubactions&logoColor=white" alt="Cómo trabajo"/></a>
+  <a href="#-el-recorrido-completo"><img src="https://img.shields.io/badge/Ecosistema-1f2a44?style=for-the-badge&logo=mermaid&logoColor=white" alt="Ecosistema"/></a>
+  <a href="#-proyectos-destacados"><img src="https://img.shields.io/badge/Proyectos-e8590c?style=for-the-badge&logo=rocket&logoColor=white" alt="Proyectos"/></a>
+  <a href="#-cómo-trabajo"><img src="https://img.shields.io/badge/C%C3%B3mo_trabajo-1f2a44?style=for-the-badge&logo=githubactions&logoColor=white" alt="Cómo trabajo"/></a>
+  <a href="#-ingeniería-de-datos-en-la-nube"><img src="https://img.shields.io/badge/Datos-ffcd42?style=for-the-badge&logo=databricks&logoColor=1f2a44" alt="Datos"/></a>
   <a href="#-stack-tecnológico"><img src="https://img.shields.io/badge/Stack-2f9e44?style=for-the-badge&logo=stackshare&logoColor=white" alt="Stack"/></a>
   <a href="#-actividad-en-github"><img src="https://img.shields.io/badge/Actividad-1f2a44?style=for-the-badge&logo=github&logoColor=white" alt="Actividad"/></a>
   <br/>
@@ -30,14 +32,27 @@ Trabajo con **Clean Architecture**, pruebas automatizadas, **Git Flow** y revisi
 
 ```console
 $ git log --oneline --graph aless/carrera
-* 7e1c4a0 (HEAD -> main) feat(lms): v2026.11.15 — constancias, vouchers con IA, efectivo por sede y calendario de aulas
+* a3f10d2 (HEAD -> main) feat(pagos): Yarby — el pago se valida solo: Yape, Plin, transferencias
+* 5d9b4c7 feat(vision): Guardian — la pantalla se tapa sola cuando alguien mira de más
+* 7e1c4a0 feat(lms): v2026.11.15 — constancias, vouchers con IA, efectivo por sede y calendario de aulas
 * 4f2c9e1 feat(lms): Educa LMS en producción para 3 institutos
 * 9c71e63 feat(movil): HueckoApp v2.0.0 publicada → v3.0.0 (APK + nube) en develop
 * 9a7d03b feat(movil): HueckoApp v1.0.0 nativa en Kotlin
 * c18e5f2 feat(ia): Camila, agente de WhatsApp con MCP
+* 6f8a21d feat(datos): primer pipeline Medallion en Databricks · tablero en Power BI
 * 2b6a4d8 chore(aprendizaje): ingeniería de datos · IA en la nube · ciberseguridad
 * 0e1f7a3 init: Ingeniería de Software
 ```
+
+---
+
+## 🗺️ El recorrido completo
+
+No tengo una lista de proyectos sueltos: tengo **un recorrido**. Un desconocido escribe por WhatsApp, Instagram, Facebook o TikTok; un bot lo atiende a la primera y lo sigue durante días; se matricula en el aula virtual; paga por Yape y el pago se valida solo; estudia, rinde y sale con su certificado. **Cada tramo de ese camino es un sistema**, y mi trabajo es que ninguno quede roto en el medio.
+
+<img src="./assets/ecosistema.svg" width="100%" alt="Plano de contexto: del primer mensaje del cliente al certificado"/>
+
+> Lo que más me enseñó este mapa: la parte difícil casi nunca está dentro de un sistema, sino **en la juntura entre dos**. El pago que llegó pero nadie registró, el lead que el bot atendió y la matrícula nunca vio. Por eso buena parte de lo que construí este año — **Yarby**, las automatizaciones con **n8n**, la **Plataforma del consorcio** — no son productos nuevos: son **costuras**.
 
 ---
 
@@ -245,6 +260,62 @@ flowchart LR
 
 </details>
 
+<br/>
+
+### 💳 Yarby — Validador de pagos &nbsp;<sub><img src="https://img.shields.io/badge/repositorio-privado-555?style=flat-square&logo=github" alt="privado"/> <img src="https://img.shields.io/badge/estado-en%20construcci%C3%B3n-ffcd42?style=flat-square" alt="en construcción"/> <img src="https://img.shields.io/badge/demo-web%20primero-1f2a44?style=flat-square" alt="web primero"/></sub>
+
+<img src="./assets/yarby.svg" width="100%" alt="Yarby — validación automática de pagos"/>
+
+Cobrar por **Yape, Plin, transferencia o depósito** tiene un punto ciego: el banco le avisa al negocio por una vía y el cliente manda su captura por otra. Conciliar eso a mano son horas, y abre la puerta a la **captura reutilizada** — el mismo comprobante enviado dos veces.
+
+**Yarby** junta las dos versiones del mismo pago. Un flujo en el celular (**Automate**) lee la notificación de Yape y la manda a la web; por el otro lado llega la captura del cliente desde **Pancake CRM**; la plataforma cruza **monto, nombre y hora**, marca lo que calza y deja en observación lo que no. Los datos van a **Supabase** con esquema normalizado, y el acceso se abre con el **DNI** bajo tres roles: `FIX` (sistemas), `MAIN` (dueño) y `TEAM` (asesores).
+
+Primero la web, después la app Android: prefiero cerrar bien el cruce antes de ponerle una app encima.
+
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Automate-1F2A44?style=for-the-badge&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pancake_CRM-FF6B35?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Yape_%C2%B7_Plin-7B2CBF?style=for-the-badge&logoColor=white"/>
+</p>
+
+<details>
+<summary><b>🔎 Por qué el cruce no es un simple <code>WHERE monto = monto</code></b></summary>
+<br/>
+
+Dos pagos del mismo monto en la misma tarde son normales; dos capturas idénticas no. El cruce se apoya en **tres señales que tienen que coincidir a la vez** y en una regla de unicidad sobre la operación, no sobre el monto:
+
+| Señal | De dónde sale | Para qué sirve |
+|---|---|---|
+| Monto | notificación + captura | descarta el grueso |
+| Nombre de quien paga | notificación | separa dos pagos iguales |
+| Hora | notificación (minuto exacto) | ordena y acota la ventana |
+| Huella de la captura | imagen recibida | detecta el comprobante reenviado |
+
+Un pago queda **validado** solo si hay notificación real detrás. Si llega una captura sin notificación, no se rechaza: se marca **observada** y la decide una persona. **Prefiero una cola de revisión antes que un cobro mal dado por bueno.**
+
+</details>
+
+<br/>
+
+### 👁️ Visión por computadora — Autocobro y Guardian &nbsp;<sub><img src="https://img.shields.io/badge/autocheckout-en%20equipo-ffcd42?style=flat-square" alt="en equipo"/> <img src="https://img.shields.io/badge/Guardian-funcionando-3ddc97?style=flat-square" alt="funcionando"/></sub>
+
+<img src="./assets/vision.svg" width="100%" alt="Visión por computadora — quiosco de autocobro y Guardian"/>
+
+Dos proyectos, el mismo problema de fondo: **decidir en tiempo real con lo que entra por una cámara.**
+
+**`autocheckout-vision`** es un quiosco de autocobro que reconoce los productos puestos sobre la bandeja y arma el ticket sin cajero. Lo trabajo con mi equipo en el repositorio `Nakusuo/autocheckout-vision`.
+
+**Guardian** mira al otro lado: vigila con la webcam si **alguien se asoma a tu pantalla por detrás** y, cuando detecta un rostro de más, trae al frente una ventana señuelo que ya estaba abierta. Lo empaqueté como **`.exe`** porque quien lo iba a usar no es técnico: debía abrirse con doble clic y nada más. Esa restricción — *«tiene que funcionar sin que te expliquen nada»* — terminó siendo la parte más interesante del diseño.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Visi%C3%B3n_por_computadora-1F2A44?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows_(.exe)-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
 ---
 
 ## 🛠️ Cómo trabajo
@@ -262,7 +333,15 @@ Uso **IA como copiloto de desarrollo** (Claude, Codex) para escribir y revisar c
 
 ---
 
-## ☁️ Interés: Ingeniería de Datos e IA en la nube
+## ☁️ Ingeniería de Datos en la nube
+
+Hacia aquí llevo la carrera, y prefiero mostrarlo con lo que ya construí antes que con una lista de tecnologías que me gustaría aprender.
+
+<img src="./assets/datos.svg" width="100%" alt="Arquitectura Medallion — del dato crudo al tablero"/>
+
+**Lo que ya hice:** armé un **pipeline de datos en la nube** con arquitectura **Medallion** (bronce · plata · oro) en mi propio workspace de **Databricks**, sobre el caso práctico TechStore del programa de CIIP LATAM; y modelé y construí el **tablero en Power BI** del caso *Distribuidora Andina* como proyecto final del curso de Inteligencia de Negocios. En paralelo, el LMS ya me dio la otra mitad del oficio: **19 trabajos cron**, conciliación automática y un cuadro de ventas entre institutos que se alimenta solo.
+
+**Hacia dónde sigo:**
 
 <p>
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
