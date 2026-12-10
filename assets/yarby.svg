@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Yarby — validación automática de pagos: lector en el celular, cruce con las capturas del CRM y base normalizada">
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#cfdbe6" stroke-width=".6"/></pattern>
+    <pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#adc0d2" stroke-width=".9"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#1f2a44" stroke-width="1.6"/></marker>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .ink { fill: #1f2a44; } .mut { fill: #5b6785; } .acc { fill: #e8590c; }
+      .flow { stroke-dasharray: 7 6; animation: flow 1s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -26; } }
+      .in {} @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .nd {} @keyframes nd { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+      .soon { animation: soon 1.8s ease-in-out infinite; } @keyframes soon { 50% { opacity: .35; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="470" rx="6" fill="#f7f4ec"/>
+  <rect width="1000" height="470" rx="6" fill="url(#G)"/>
+  <rect x="10" y="10" width="980" height="450" fill="none" stroke="#1f2a44" stroke-width="1.6"/>
+
+  <g class="m">
+    <rect x="34" y="32" width="64" height="24" fill="#e8590c"/>
+    <text x="66" y="49" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">FIG. 3</text>
+    <text x="112" y="50" font-size="20" font-weight="800" class="ink">Yarby <tspan font-weight="400" class="mut" font-size="15">— diagrama de validación de pagos</tspan></text>
+    <text x="36" y="80" font-size="13" class="mut">Dos versiones del mismo pago se cruzan solas: la que anuncia el banco y la que manda el cliente.</text>
+  </g>
+
+  <!-- Fuente 1: lector en el celular -->
+  <g class="m in" style="animation-delay:.1s">
+    <rect x="46" y="118" width="240" height="104" fill="#1f2a44"/>
+    <rect x="40" y="112" width="240" height="104" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="252" y="122" width="16" height="24" rx="2" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+    <circle cx="260" cy="141" r="1.6" fill="#1f2a44"/>
+    <text x="54" y="136" font-size="11" class="mut">«lector · celular»</text>
+    <text x="54" y="157" font-size="15" font-weight="800" class="ink">Automate</text>
+    <path d="M40 168H280" stroke="#1f2a44" stroke-width="1.5"/>
+    <text x="54" y="188" font-size="12" class="ink">lee la notificación de Yape</text>
+    <text x="54" y="206" font-size="12" class="mut">monto · nombre · hora</text>
+  </g>
+
+  <!-- Fuente 2: captura del cliente -->
+  <g class="m in" style="animation-delay:.3s">
+    <rect x="46" y="252" width="240" height="104" fill="#1f2a44"/>
+    <rect x="40" y="246" width="240" height="104" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="250" y="256" width="20" height="16" rx="2" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+    <path d="M254 268l5-5 4 4 4-5" fill="none" stroke="#1f2a44" stroke-width="1.4"/>
+    <text x="54" y="270" font-size="11" class="mut">«mensajería»</text>
+    <text x="54" y="291" font-size="15" font-weight="800" class="ink">Pancake CRM</text>
+    <path d="M40 302H280" stroke="#1f2a44" stroke-width="1.5"/>
+    <text x="54" y="322" font-size="12" class="ink">captura que llega por WhatsApp</text>
+    <text x="54" y="340" font-size="12" class="mut">Yape · Plin · transferencia</text>
+  </g>
+
+  <!-- Núcleo: Yarby -->
+  <path class="flow" d="M280 164C330 164 330 208 352 208" fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)"/>
+  <path class="flow" d="M280 298C330 298 330 254 352 254" fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)"/>
+  <text class="m mut" x="316" y="150" font-size="11" text-anchor="middle">«webhook»</text>
+  <text class="m mut" x="316" y="325" font-size="11" text-anchor="middle">«captura»</text>
+
+  <g class="m in" style="animation-delay:.5s">
+    <rect x="368" y="178" width="214" height="106" fill="#1f2a44"/>
+    <rect x="362" y="172" width="214" height="106" fill="#e8590c" stroke="#1f2a44" stroke-width="2"/>
+    <text x="469" y="194" font-size="11" fill="#fff3e8" text-anchor="middle">«plataforma web»</text>
+    <text x="469" y="221" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">Yarby</text>
+    <text x="469" y="245" font-size="11" fill="#fff3e8" text-anchor="middle">cruza monto · nombre · hora</text>
+    <text x="469" y="261" font-size="11" fill="#fff3e8" text-anchor="middle">marca el duplicado y el faltante</text>
+  </g>
+
+  <!-- Decisión -->
+  <g class="m in" style="animation-delay:1.1s">
+    <path d="M469 284V300" stroke="#1f2a44" stroke-width="1.6"/>
+    <circle cx="469" cy="307" r="7" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="469" y="332" font-size="11" class="mut" text-anchor="middle">«resultado»</text>
+    <text x="469" y="349" font-size="12" font-weight="700" class="ink" text-anchor="middle">validado · pendiente · observado</text>
+  </g>
+
+  <g fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)">
+    <path class="flow" d="M576 212C616 212 616 140 652 140"/>
+    <path class="flow" d="M576 240C616 240 616 212 652 212"/>
+    <path class="flow" d="M576 240C616 240 616 268 652 268" stroke-opacity=".45"/>
+  </g>
+  <text class="m mut" x="614" y="118" font-size="11" text-anchor="middle">«persiste»</text>
+
+  <!-- Nodos derechos -->
+  <g class="m" font-size="13">
+    <g class="nd" style="animation-delay:.7s">
+      <path d="M662 118l8-8h282l-8 8zM944 118l8-8v44l-8 8z" fill="#dfe7f1" stroke="#1f2a44" stroke-width="1.5"/>
+      <rect x="662" y="118" width="282" height="44" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+      <text x="676" y="145" class="mut" font-size="11">«base de datos»</text>
+      <text x="776" y="145" class="ink" font-weight="800">Supabase</text>
+      <rect x="854" y="129" width="80" height="22" rx="11" fill="#2f9e44"/>
+      <text x="894" y="144" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">normalizada</text>
+    </g>
+    <g class="nd" style="animation-delay:.9s">
+      <rect x="662" y="190" width="282" height="44" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+      <text x="676" y="217" class="mut" font-size="11">«acceso»</text>
+      <text x="748" y="217" class="ink" font-weight="800">DNI</text>
+      <text x="790" y="217" class="mut" font-size="11">como usuario</text>
+    </g>
+    <g class="nd" style="animation-delay:1.1s">
+      <rect x="662" y="246" width="282" height="104" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+      <text x="676" y="268" class="mut" font-size="11">«roles»</text>
+      <g font-size="12.5">
+        <rect x="676" y="278" width="56" height="20" fill="#1f2a44"/>
+        <text x="704" y="292" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">FIX</text>
+        <text x="742" y="292" class="ink">sistemas <tspan class="mut">· rango superior</tspan></text>
+        <rect x="676" y="302" width="56" height="20" fill="#e8590c"/>
+        <text x="704" y="316" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">MAIN</text>
+        <text x="742" y="316" class="ink">dueño</text>
+        <rect x="676" y="326" width="56" height="20" fill="#5b6785"/>
+        <text x="704" y="340" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">TEAM</text>
+        <text x="742" y="340" class="ink">asesores</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Especificaciones -->
+  <g class="m">
+    <text x="36" y="366" font-size="11" class="mut" letter-spacing="1">ESPECIFICACIONES</text>
+    <g class="in" style="animation-delay:1.4s">
+      <rect x="36" y="376" width="928" height="62" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+      <path d="M221.6 376V438M407.2 376V438M592.8 376V438M778.4 376V438" stroke="#1f2a44" stroke-width="1.2"/>
+      <g text-anchor="middle">
+        <text x="128" y="405" font-size="20" font-weight="800" class="ink">4</text><text x="128" y="425" font-size="11" class="mut">medios de pago</text>
+        <text x="314" y="405" font-size="20" font-weight="800" class="ink">3</text><text x="314" y="425" font-size="11" class="mut">roles con permisos</text>
+        <text x="500" y="405" font-size="20" font-weight="800" class="acc">cruce</text><text x="500" y="425" font-size="11" class="mut">lector ↔ captura</text>
+        <text x="686" y="405" font-size="20" font-weight="800" class="ink">anti</text><text x="686" y="425" font-size="11" class="mut">captura reutilizada</text>
+        <text x="871" y="405" font-size="20" font-weight="800" fill="#f59f00" class="soon">en curso</text><text x="871" y="425" font-size="11" class="mut">web primero, app después</text>
+      </g>
+    </g>
+  </g>
+</svg>
