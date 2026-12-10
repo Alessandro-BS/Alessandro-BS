@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-label="Plano de contexto: del primer mensaje del cliente al certificado, y qué sistema atiende cada tramo">
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#cfdbe6" stroke-width=".6"/></pattern>
+    <pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#adc0d2" stroke-width=".9"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#1f2a44" stroke-width="1.6"/></marker>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .ink { fill: #1f2a44; } .mut { fill: #5b6785; } .acc { fill: #e8590c; }
+      .flow { stroke-dasharray: 7 6; animation: flow 1s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -26; } }
+      .in {} @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; } @keyframes pulse { 50% { opacity: .35; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="450" rx="6" fill="#f7f4ec"/>
+  <rect width="1000" height="450" rx="6" fill="url(#G)"/>
+  <rect x="10" y="10" width="980" height="430" fill="none" stroke="#1f2a44" stroke-width="1.6"/>
+  <g stroke="#1f2a44" stroke-width="1.6"><path d="M10 30H22M30 10V22M990 30H978M970 10V22M10 420H22M30 440V428M990 420H978M970 440V428"/></g>
+
+  <g class="m">
+    <rect x="34" y="32" width="84" height="24" fill="#1f2a44"/>
+    <text x="76" y="49" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">PLANO 00</text>
+    <text x="132" y="50" font-size="20" font-weight="800" class="ink">El recorrido completo <tspan font-weight="400" class="mut" font-size="15">— diagrama de contexto</tspan></text>
+    <text x="36" y="80" font-size="13" class="mut">Del «hola» de un desconocido al certificado firmado. Estos son los tramos que mantengo y lo que construí para cada uno.</text>
+  </g>
+
+  <!-- Carriles -->
+  <g class="m mut" font-size="10.5" letter-spacing="1">
+    <text x="40" y="112" class="mut">1 · LLEGA</text>
+    <text x="256" y="112" class="mut">2 · CONVERSA</text>
+    <text x="484" y="112" class="mut">3 · ESTUDIA</text>
+    <text x="716" y="112" class="mut">4 · PAGA Y SE TITULA</text>
+  </g>
+  <g stroke="#1f2a44" stroke-width="1.2" stroke-dasharray="6 5"><path d="M240 100V330M466 100V330M700 100V330"/></g>
+
+  <!-- 1 Canales -->
+  <g class="m in" style="animation-delay:.1s" font-size="12">
+    <rect x="40" y="124" width="184" height="30" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.8"/>
+    <text x="54" y="144" class="ink">WhatsApp</text>
+    <rect x="40" y="160" width="184" height="30" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.8"/>
+    <text x="54" y="180" class="ink">Instagram</text>
+    <rect x="40" y="196" width="184" height="30" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.8"/>
+    <text x="54" y="216" class="ink">Facebook</text>
+    <rect x="40" y="232" width="184" height="30" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.8"/>
+    <text x="54" y="252" class="ink">TikTok</text>
+    <text x="40" y="288" font-size="11" class="mut">4 canales, una sola</text>
+    <text x="40" y="304" font-size="11" class="mut">bandeja para el equipo</text>
+  </g>
+  <g fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)">
+    <path class="flow" d="M224 139C240 139 240 170 254 170"/>
+    <path class="flow" d="M224 175C240 175 240 190 254 190"/>
+    <path class="flow" d="M224 211C240 211 240 210 254 210"/>
+    <path class="flow" d="M224 247C240 247 240 230 254 230"/>
+  </g>
+
+  <!-- 2 Atención -->
+  <g class="m in" style="animation-delay:.3s">
+    <rect x="262" y="130" width="194" height="40" fill="#1f2a44"/>
+    <rect x="256" y="124" width="194" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="270" y="140" font-size="10.5" class="mut">«bot»</text>
+    <text x="270" y="157" font-size="13" font-weight="800" class="ink">Camila · Botcake</text>
+
+    <rect x="262" y="186" width="194" height="40" fill="#1f2a44"/>
+    <rect x="256" y="180" width="194" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="270" y="196" font-size="10.5" class="mut">«remarketing»</text>
+    <text x="270" y="213" font-size="13" font-weight="800" class="ink">GoHighLevel</text>
+
+    <rect x="262" y="242" width="194" height="40" fill="#1f2a44"/>
+    <rect x="256" y="236" width="194" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="270" y="252" font-size="10.5" class="mut">«bandeja · ventas»</text>
+    <text x="270" y="269" font-size="13" font-weight="800" class="ink">Pancake CRM</text>
+    <text x="256" y="304" font-size="11" class="mut">bienvenida al instante y</text>
+    <text x="256" y="320" font-size="11" class="mut">seguimiento a 2 h, 6 h, 2 d…</text>
+  </g>
+  <g fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)">
+    <path class="flow" d="M450 144C462 144 462 180 480 180"/>
+    <path class="flow" d="M450 256C462 256 462 220 480 220"/>
+  </g>
+
+  <!-- 3 Núcleo -->
+  <g class="m in" style="animation-delay:.5s">
+    <rect x="494" y="130" width="190" height="140" fill="#1f2a44"/>
+    <rect x="488" y="124" width="190" height="140" fill="#e8590c" stroke="#1f2a44" stroke-width="2"/>
+    <text x="583" y="146" font-size="10.5" fill="#fff3e8" text-anchor="middle">«aula virtual»</text>
+    <text x="583" y="172" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">Educa LMS</text>
+    <path d="M504 184H662" stroke="#fff3e8" stroke-width="1.2"/>
+    <g font-size="11" fill="#fff3e8" text-anchor="middle">
+      <text x="583" y="204">matrícula · clases · exámenes</text>
+      <text x="583" y="222">constancias · certificados</text>
+    </g>
+    <g text-anchor="middle">
+      <rect x="512" y="234" width="142" height="20" rx="10" fill="#1f2a44"/>
+      <text x="583" y="248" font-size="10.5" fill="#fff" font-weight="700">4 institutos · 1 código</text>
+    </g>
+    <text x="488" y="296" font-size="11" class="mut">una base de código que se</text>
+    <text x="488" y="312" font-size="11" class="mut">genera por marca</text>
+  </g>
+  <g fill="none" stroke="#1f2a44" stroke-width="1.6" marker-end="url(#a)">
+    <path class="flow" d="M678 164C694 164 694 150 714 150"/>
+    <path class="flow" d="M678 200C694 200 694 212 714 212"/>
+    <path class="flow" d="M678 236C694 236 694 272 714 272"/>
+  </g>
+
+  <!-- 4 Cobros y datos -->
+  <g class="m in" style="animation-delay:.7s">
+    <rect x="728" y="130" width="226" height="40" fill="#1f2a44"/>
+    <rect x="722" y="124" width="226" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="736" y="140" font-size="10.5" class="mut">«facturación»</text>
+    <text x="736" y="157" font-size="13" font-weight="800" class="ink">comprobante electrónico</text>
+
+    <rect x="728" y="192" width="226" height="40" fill="#1f2a44"/>
+    <rect x="722" y="186" width="226" height="40" fill="#ffcd42" stroke="#1f2a44" stroke-width="2"/>
+    <text x="736" y="202" font-size="10.5" class="ink">«validación de pagos»</text>
+    <text x="736" y="219" font-size="13" font-weight="800" class="ink">Yarby <tspan font-weight="400" font-size="11">· Yape · Plin</tspan></text>
+
+    <rect x="728" y="254" width="226" height="40" fill="#1f2a44"/>
+    <rect x="722" y="248" width="226" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="736" y="264" font-size="10.5" class="mut">«dirección»</text>
+    <text x="736" y="281" font-size="13" font-weight="800" class="ink">ranking entre sedes</text>
+    <text x="722" y="320" font-size="11" class="mut">lo cobrado se concilia solo y</text>
+    <text x="722" y="336" font-size="11" class="mut">sube al cuadro del consorcio</text>
+  </g>
+
+  <!-- Bus n8n -->
+  <g class="m in" style="animation-delay:.9s">
+    <rect x="36" y="352" width="928" height="40" fill="#1f2a44" stroke="#1f2a44" stroke-width="2"/>
+    <circle class="pulse" cx="60" cy="372" r="5" fill="#2f9e44"/>
+    <text x="78" y="377" font-size="12.5" font-weight="800" fill="#fff">n8n</text>
+    <text x="124" y="377" font-size="12" fill="#cfdbe6">— el pegamento: mueve el lead, el pago y el alumno entre todo lo de arriba, sin que nadie copie y pegue</text>
+    <g stroke="#5b6785" stroke-width="1.4" fill="none">
+      <path d="M132 352V342M360 352V342M583 352V342M835 352V342"/>
+    </g>
+  </g>
+
+  <g class="m">
+    <text x="36" y="416" font-size="11" class="mut">LEYENDA</text>
+    <rect x="112" y="406" width="14" height="12" fill="#e8590c" stroke="#1f2a44" stroke-width="1.2"/>
+    <text x="134" y="416" font-size="11" class="ink">lo que escribí yo</text>
+    <rect x="266" y="406" width="14" height="12" fill="#ffcd42" stroke="#1f2a44" stroke-width="1.2"/>
+    <text x="288" y="416" font-size="11" class="ink">en construcción</text>
+    <rect x="420" y="406" width="14" height="12" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.2"/>
+    <text x="442" y="416" font-size="11" class="ink">servicio que configuro e integro</text>
+  </g>
+</svg>
