@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="Visión por computadora: quiosco de autocobro y Guardian, dos usos de la misma cámara">
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#cfdbe6" stroke-width=".6"/></pattern>
+    <pattern id="G" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g)"/><path d="M100 0H0V100" fill="none" stroke="#adc0d2" stroke-width=".9"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#1f2a44" stroke-width="1.6"/></marker>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .ink { fill: #1f2a44; } .mut { fill: #5b6785; } .acc { fill: #e8590c; }
+      .flow { stroke-dasharray: 7 6; animation: flow 1s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -26; } }
+      .in {} @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .scan { animation: scan 2.4s ease-in-out infinite; } @keyframes scan { 0%,100% { transform: translateY(0); } 50% { transform: translateY(34px); } }
+      .soon { animation: soon 1.8s ease-in-out infinite; } @keyframes soon { 50% { opacity: .35; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="430" rx="6" fill="#f7f4ec"/>
+  <rect width="1000" height="430" rx="6" fill="url(#G)"/>
+  <rect x="10" y="10" width="980" height="410" fill="none" stroke="#1f2a44" stroke-width="1.6"/>
+
+  <g class="m">
+    <rect x="34" y="32" width="64" height="24" fill="#e8590c"/>
+    <text x="66" y="49" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">FIG. 4</text>
+    <text x="112" y="50" font-size="20" font-weight="800" class="ink">Visión por computadora <tspan font-weight="400" class="mut" font-size="15">— dos usos de la misma cámara</tspan></text>
+    <text x="36" y="80" font-size="13" class="mut">Una cámara que mira hacia afuera cobra; una que mira hacia adentro protege la pantalla.</text>
+  </g>
+
+  <path d="M500 100V390" stroke="#1f2a44" stroke-width="1.2" stroke-dasharray="6 5"/>
+
+  <!-- Izquierda: autocheckout -->
+  <g class="m in" style="animation-delay:.1s">
+    <text x="36" y="112" font-size="11" class="mut" letter-spacing="1">A · HACIA AFUERA</text>
+    <rect x="46" y="130" width="420" height="150" fill="#1f2a44"/>
+    <rect x="40" y="124" width="420" height="150" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="432" y="134" width="16" height="20" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+    <rect x="427" y="138" width="10" height="4" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.5"/>
+    <rect x="427" y="146" width="10" height="4" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.5"/>
+    <text x="54" y="146" font-size="11" class="mut">«quiosco»</text>
+    <text x="54" y="168" font-size="16" font-weight="800" class="ink">autocheckout-vision</text>
+    <path d="M40 180H460" stroke="#1f2a44" stroke-width="1.5"/>
+
+    <!-- bandeja escaneada -->
+    <g transform="translate(58,196)">
+      <rect width="120" height="66" fill="#f7f4ec" stroke="#1f2a44" stroke-width="1.5"/>
+      <rect x="14" y="16" width="30" height="34" fill="#e8590c" stroke="#1f2a44" stroke-width="1.2"/>
+      <rect x="52" y="26" width="24" height="24" fill="#ffcd42" stroke="#1f2a44" stroke-width="1.2"/>
+      <circle cx="96" cy="38" r="12" fill="#2f9e44" stroke="#1f2a44" stroke-width="1.2"/>
+      <path class="scan" d="M0 14H120" stroke="#e8590c" stroke-width="2"/>
+    </g>
+    <path class="flow" d="M186 229H218" stroke="#1f2a44" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+    <g font-size="12.5" class="ink">
+      <text x="226" y="212">1. detecta los productos</text>
+      <text x="226" y="234">2. arma el ticket solo</text>
+      <text x="226" y="256">3. el cliente paga sin cajero</text>
+    </g>
+  </g>
+  <g class="m in" style="animation-delay:.5s">
+    <rect x="40" y="292" width="420" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="54" y="317" font-size="12" class="mut">repo <tspan class="ink" font-weight="700">Nakusuo/autocheckout-vision</tspan></text>
+    <rect x="356" y="302" width="92" height="20" rx="10" fill="#f59f00" class="soon"/>
+    <text x="402" y="316" fill="#1f2a44" font-size="11" font-weight="700" text-anchor="middle">en equipo</text>
+  </g>
+
+  <!-- Derecha: Guardian -->
+  <g class="m in" style="animation-delay:.3s">
+    <text x="540" y="112" font-size="11" class="mut" letter-spacing="1">B · HACIA ADENTRO</text>
+    <rect x="546" y="130" width="414" height="150" fill="#1f2a44"/>
+    <rect x="540" y="124" width="414" height="150" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="926" y="134" width="16" height="20" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+    <rect x="921" y="138" width="10" height="4" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.5"/>
+    <rect x="921" y="146" width="10" height="4" fill="#fffdf7" stroke="#1f2a44" stroke-width="1.5"/>
+    <text x="554" y="146" font-size="11" class="mut">«escritorio»</text>
+    <text x="554" y="168" font-size="16" font-weight="800" class="ink">Guardian</text>
+    <path d="M540 180H954" stroke="#1f2a44" stroke-width="1.5"/>
+
+    <g transform="translate(556,196)">
+      <rect width="120" height="66" fill="#f7f4ec" stroke="#1f2a44" stroke-width="1.5"/>
+      <circle cx="40" cy="30" r="12" fill="#dfe7f1" stroke="#1f2a44" stroke-width="1.2"/>
+      <path d="M28 58c0-10 5-16 12-16s12 6 12 16" fill="#dfe7f1" stroke="#1f2a44" stroke-width="1.2"/>
+      <circle cx="86" cy="24" r="10" fill="#e8590c" stroke="#1f2a44" stroke-width="1.2"/>
+      <path d="M78 50c0-8 4-14 8-14s8 6 8 14" fill="#e8590c" stroke="#1f2a44" stroke-width="1.2"/>
+      <rect class="soon" x="72" y="8" width="30" height="54" fill="none" stroke="#e8590c" stroke-width="1.6" stroke-dasharray="4 3"/>
+    </g>
+    <path class="flow" d="M684 229H716" stroke="#1f2a44" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+    <g font-size="12.5" class="ink">
+      <text x="724" y="212">1. ve un rostro de más</text>
+      <text x="724" y="234">2. trae al frente el señuelo</text>
+      <text x="724" y="256" class="mut">(una hoja de cálculo cualquiera)</text>
+    </g>
+  </g>
+  <g class="m in" style="animation-delay:.7s">
+    <rect x="540" y="292" width="414" height="40" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <text x="554" y="317" font-size="12" class="mut">se entrega como <tspan class="ink" font-weight="700">.exe</tspan>, sin instalar nada</text>
+    <rect x="850" y="302" width="92" height="20" rx="10" fill="#2f9e44"/>
+    <text x="896" y="316" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">funcionando</text>
+  </g>
+
+  <!-- Nota de diseño -->
+  <g class="m in" style="animation-delay:.9s">
+    <rect x="36" y="348" width="928" height="50" fill="#fffdf7" stroke="#1f2a44" stroke-width="2"/>
+    <rect x="36" y="348" width="6" height="50" fill="#e8590c"/>
+    <text x="58" y="370" font-size="11" class="mut" letter-spacing="1">NOTA</text>
+    <text x="58" y="388" font-size="12.5" class="ink">Los dos resuelven lo mismo: decidir en tiempo real, con lo que entra por la cámara y sin que nadie tenga que mirar la pantalla.</text>
+  </g>
+</svg>
