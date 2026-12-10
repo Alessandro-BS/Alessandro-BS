@@ -15,7 +15,7 @@
     <text class="k" x="22" y="65">AUTOR</text><text class="v" x="22" y="80">Aless Bustamante</text>
     <text class="k" x="344" y="34">DISCIPLINA</text><text class="v" x="344" y="58">Ingeniería de</text><text class="v" x="344" y="74">Software</text>
     <text class="k" x="574" y="34">UBICACIÓN</text><text class="v" x="574" y="62">Lima, Perú</text>
-    <text class="k" x="734" y="34">REV.</text><text class="v" x="734" y="62">2026.10</text>
+    <text class="k" x="734" y="34">REV.</text><text class="v" x="734" y="62">2026.12</text>
     <text class="k" x="844" y="34">ESTADO</text>
     <circle class="p" cx="851" cy="57" r="5" fill="#2f9e44"/><text class="v" x="862" y="62" fill="#2f9e44" style="fill:#2f9e44">passing</text>
   </g>
